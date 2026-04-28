@@ -1,0 +1,6 @@
+{
+  "name": "Neon Pulse",
+  "description": "A dark neon Snake game integrated with a background music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
